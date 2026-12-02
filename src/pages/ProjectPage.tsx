@@ -131,6 +131,31 @@ export default function ProjectPage() {
           )}
         </section>
 
+        {project.videos && project.videos.length > 0 && (
+          <section className="mt-12">
+            <Heading>Vídeos</Heading>
+            <div className="mt-6 grid gap-6 lg:grid-cols-2">
+              {project.videos.map((v) => (
+                <figure key={v.src} className="card p-3">
+                  <video
+                    controls
+                    preload="metadata"
+                    className="aspect-video w-full rounded-lg bg-ink"
+                    aria-label={v.title}
+                  >
+                    <source src={v.src} type="video/mp4" />
+                    Seu navegador não consegue tocar este vídeo.
+                  </video>
+                  <figcaption className="px-1 pb-1 pt-3">
+                    <p className="text-sm font-medium">{v.title}</p>
+                    <p className="mt-1 text-sm text-muted">{v.description}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* v) Participação e tecnologias que utilizei */}
         <section className="mt-12">
           <Heading>Minha participação</Heading>

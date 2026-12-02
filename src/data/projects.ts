@@ -1,6 +1,8 @@
 export type ProjectLink = { label: string; href: string; kind: 'code' | 'site' }
 export type Screenshot = { src: string; caption: string }
 
+export type Video = { src: string; title: string; description: string }
+
 export type Project = {
   slug: string
   semester: number
@@ -21,6 +23,8 @@ export type Project = {
   codeNote?: string
   /** Screenshots do projeto em funcionamento (iv) */
   screenshots: Screenshot[]
+  /** Vídeos do projeto, guardados no próprio site */
+  videos?: Video[]
   /** Observação exibida sob o título das screenshots (ex.: como foram capturadas) */
   screenshotsNote?: string
   /** O que eu fiz no projeto (v) */
