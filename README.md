@@ -1,6 +1,6 @@
 # Meu portfólio
 
-Portfólio que fiz para a disciplina de Laboratório de Desenvolvimento Multiplataforma, na FATEC Zona Leste (curso de Desenvolvimento de Software Multiplataforma). Aqui estão os projetos dos 5 primeiros semestres, os dados do curso, onde trabalho, cursos, certificados e idiomas.
+Portfólio que fiz para a disciplina de Laboratório de Desenvolvimento Multiplataforma, na FATEC Zona Leste (curso de Desenvolvimento de Software Multiplataforma). Aqui estão os projetos do 1º ao 6º semestre, os dados do curso, onde trabalho, cursos, certificados e idiomas.
 
 - Site no ar: https://portfolio-tau-nine-zvpd1nb7em.vercel.app
 - Meu GitHub: https://github.com/lugustavos
@@ -26,6 +26,7 @@ Cada projeto abre numa página própria, com o nome, a descrição e as tecnolog
 | 3º | Center Pet (Web) | adoção de animais |
 | 4º | Swaply | troca de conhecimento com cursos e aulas |
 | 5º | Center Pet (Mobile) | app de adoção em React Native |
+| 6º | Ampéra | monitoramento de consumo de energia com IoT |
 
 ## Como rodar na sua máquina
 

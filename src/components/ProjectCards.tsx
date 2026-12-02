@@ -10,7 +10,7 @@ export function ProjectCards() {
     <section id="projetos" className="section">
       <div className="container-content">
         <SectionTitle title="Projetos da faculdade">
-          Fiz um projeto por semestre, do 1º ao 5º. Clique em um deles para ver a página completa, com descrição,
+          Fiz um projeto por semestre, do 1º ao 6º. Clique em um deles para ver a página completa, com descrição,
           código, prints e o que eu fiz em cada um.
         </SectionTitle>
 
