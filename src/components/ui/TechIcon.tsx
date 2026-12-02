@@ -41,12 +41,34 @@ import {
   SiTailwindcss,
   SiVercel,
   SiVite,
+  SiAndroid,
+  SiFlyway,
+  SiGithubactions,
+  SiGradle,
+  SiJetpackcompose,
+  SiJunit5,
+  SiKotlin,
+  SiMqtt,
+  SiPostgresql,
+  SiSpringboot,
+  SiSwagger,
 } from 'react-icons/si'
 
 type Rule = [RegExp, IconType, string]
 
 // A ordem importa: regras mais específicas primeiro.
 const rules: Rule[] = [
+  [/github actions/i, SiGithubactions, '#2088ff'],
+  [/kotlin|ktor/i, SiKotlin, '#7f52ff'],
+  [/spring/i, SiSpringboot, '#5a9a2e'],
+  [/postgres/i, SiPostgresql, '#336791'],
+  [/flyway/i, SiFlyway, '#cc0200'],
+  [/mqtt/i, SiMqtt, '#8a2a8a'],
+  [/compose/i, SiJetpackcompose, '#4285f4'],
+  [/android/i, SiAndroid, '#2e9e5b'],
+  [/gradle/i, SiGradle, '#02303a'],
+  [/swagger|openapi/i, SiSwagger, '#5aa700'],
+  [/junit/i, SiJunit5, '#25a162'],
   [/react native/i, FaReact, '#2a9fd6'],
   [/expo/i, SiExpo, '#000020'],
   [/react (router|navigation)/i, SiReactrouter, '#ca4245'],
