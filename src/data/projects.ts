@@ -341,9 +341,12 @@ export const projects: Project[] = [
       { src: '/projects/ampera/01-painel.png', caption: 'Painel ao vivo: potência, tensão, corrente, energia e custo' },
       { src: '/projects/ampera/02-sensores.png', caption: 'Sensores cadastrados' },
       { src: '/projects/ampera/03-tarifas.png', caption: 'Tarifas' },
+      { src: '/projects/ampera/05-tarifa-formulario.png', caption: 'Cadastro de tarifa (Gravar e Limpar Campos)' },
+      { src: '/projects/ampera/04-alertas.png', caption: 'Alertas' },
+      { src: '/projects/ampera/06-alerta-formulario.png', caption: 'Edição de alerta' },
     ],
     screenshotsNote:
-      'Prints do aplicativo funcionando, tirados da apresentação do projeto, com o painel medindo uma carga real na bancada IoT.',
+      'O painel ao vivo vem da apresentação do projeto, com a bancada IoT medindo uma carga real. As outras telas foram capturadas com o aplicativo rodando localmente, com os dados de demonstração do próprio repositório.',
     participation: [
       'Fiquei com as entidades Tarifa e Alerta em todas as camadas. No backend: entidade e migration, repositório com busca LIKE, serviço, controller, DTOs, mapper e validação. No aplicativo: o modelo, o formulário (Gravar e Limpar Campos) e a tela de cadastro.',
       'Implementei as regras de negócio do cálculo de custo pela tarifa vigente e da avaliação dos alertas, e escrevi os testes dessas regras.',
