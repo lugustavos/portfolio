@@ -323,18 +323,20 @@ export const projects: Project[] = [
     links: [
       { label: 'Código do backend', href: 'https://github.com/Ampera-PI/ampera-backend', kind: 'code' },
       { label: 'Código do aplicativo', href: 'https://github.com/Ampera-PI/ampera-app', kind: 'code' },
+    ],
+    codeNote: 'O repositório da bancada IoT (ampera-iot) não é público. Os vídeos abaixo mostram o projeto funcionando.',
+    videos: [
       {
-        label: 'Vídeo do projeto físico (bancada IoT)',
-        href: 'https://drive.google.com/file/d/1X_ue1FV909mwn3wg9doV1L11mfsGW3hE/view?usp=sharing',
-        kind: 'site',
+        src: '/projects/ampera/videos/projeto.mp4',
+        title: 'Projeto físico (bancada IoT)',
+        description: 'A bancada IoT que mede o consumo de uma carga real.',
       },
       {
-        label: 'Vídeo do painel do aplicativo',
-        href: 'https://drive.google.com/file/d/1HcdzG-ZAXVBIW5D5Ycs0tly2ZAQOR8kc/view?usp=sharing',
-        kind: 'site',
+        src: '/projects/ampera/videos/site.mp4',
+        title: 'Painel do aplicativo',
+        description: 'O painel do aplicativo funcionando.',
       },
     ],
-    codeNote: 'O repositório da bancada IoT (ampera-iot) não é público. Os vídeos mostram o projeto funcionando.',
     screenshots: [
       { src: '/projects/ampera/01-painel.png', caption: 'Painel ao vivo: potência, tensão, corrente, energia e custo' },
       { src: '/projects/ampera/02-sensores.png', caption: 'Sensores cadastrados' },
